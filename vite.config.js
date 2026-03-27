@@ -1,4 +1,4 @@
 export default defineConfig({
   plugins: [react()],
-  base: "Week1-React-", //YourRepoName
+  base: "/Week1-React-/", //YourRepoName
 })
