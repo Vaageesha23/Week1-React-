@@ -1,4 +1,9 @@
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+
+// https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: "/Week1-React-/", //YourRepoName
+   base: "/Week1-React-/", //YourRepoName
+
 })
