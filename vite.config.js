@@ -1,4 +1,4 @@
 export default defineConfig({
   plugins: [react()],
-  base: "/ReactGitDeployDemo/", //YourRepoName
+  base: "Week1-React-", //YourRepoName
 })
